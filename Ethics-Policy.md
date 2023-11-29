@@ -1,5 +1,5 @@
 # Core Items
-1. Focusing on helping society by empowering people to take the reins of their health
+1. Focused on helping society by empowering people to take the reins of their health
 2. Holding ourselves responsible for the health data of our users
 3. Being honest with how our users’ health data is used
 4. Ensuring that our app and products work properly to avoid health related harm
