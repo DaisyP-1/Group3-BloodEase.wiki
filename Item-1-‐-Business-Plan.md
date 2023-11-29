@@ -1,11 +1,11 @@
 # BloodEase
 
-## Long-Term Vision Statement
+# Long-Term Vision Statement
 
-### External Opportunities
+# External Opportunities
 
-#### Teams
+# Teams
 
-##### Business Strategy
+# Business Strategy
 
-###### Slogan
+# Slogan
