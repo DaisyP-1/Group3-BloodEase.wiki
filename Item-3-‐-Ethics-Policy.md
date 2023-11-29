@@ -12,7 +12,6 @@
 
 # Board
 
-*** 
 
 ## Anne Wojcicki
 
