@@ -42,7 +42,10 @@ For the next 3-5 years, we want to focus on making our product more comfortable,
 
 ### OKR 2 - 
 
-### OKR 3 - 
+### OKR 3 - Improve Affordability
+The objective is to lower our products price by 5%. We think this is a realistic goal but hope to lower the price further in the future. The key results would be to lower the cost of production by at least 5%, to negotiate a good deal with our material wholesaler to lower production cost, and to increase the amount of products sold by 5%. 
+We think decent and cheap company exposure like social media attention and internet ads can help increase the amount of products sold.
+
 
 
 # Slogan
