@@ -12,7 +12,7 @@
 # Board
 
 
-## Sundar Pichai
+> ## Sundar Pichai
 
 ![](https://assets.weforum.org/sf_account/image/responsive_small_webp_rA_TF_tkRNKjxk_gzlr9UlBXMhuoPZNeRaRO7-ys_xw.webp)
 
