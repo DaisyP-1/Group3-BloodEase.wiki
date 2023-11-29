@@ -9,9 +9,9 @@
 # Board
 
 ## Anne Wojcicki
-[Anne Wojcicki](https://www.britannica.com/biography/Anne-Wojcicki) is american entrepreneur and co founder and ceo of 23andme, a biotechnology and personal genomics company. Born on july 23m 1973 in sanmateo county california, she came rom a background in biology and healthcare in her years. She earned adegree in biology from yale university. In 2006 wojcicicji co founder 23and me with the goal in mind to provide individuals with acces to ther genetic information to better understand their ancestry health and there health long side.
+Anne Wojcicki is american entrepreneur and co founder and ceo of 23andme, a biotechnology and personal genomics company. Born on july 23m 1973 in sanmateo county california, she came rom a background in biology and healthcare in her years. She earned adegree in biology from yale university. In 2006 wojcicicji co founder 23and me with the goal in mind to provide individuals with acces to ther genetic information to better understand their ancestry health and there health long side.
 The reason I want her on the board is because she how shown care about people personal data and wanting to improve people lifes by know who they area anbd what they need to prosuited a healthier life. WIth that in in mind her history will help improve the company by giving idea of how to work with peoples blood and also keeping taps on user health to see what they need to do for there improvement of there health futhering more our produtces to other who need it for there health.   
-https://www.britannica.com/biography/Anne-Wojcicki
+[Reference](https://www.britannica.com/biography/Anne-Wojcicki)
 
 
 
@@ -21,7 +21,7 @@ Sundar Pichai is the current CEO of Google and has been since 2015. Before this,
 
 	We believe that Pichai would be a great candidate for our board because he has lots of technology and group managing experience. His tech background will help guide our team’s direction for BloodEase’s app and health gadgets. He can also pitch in with new ideas for our company. The LinkedIn article where we found his biography describes him as “an excellent leader and diplomat” who is “known for building strong teams, avoiding office politics, and respecting everyone’s opinion.” We believe he would work well in advising our company on how to build good work teams. His reputation of respecting everyone’s opinion will also establish a good atmosphere in our company’s work environment. 
 
-https://www.linkedin.com/pulse/career-story-sundar-pichai-google-gem-rajat-taneja
+[Reference](https://www.linkedin.com/pulse/career-story-sundar-pichai-google-gem-rajat-taneja)
 
 
 
