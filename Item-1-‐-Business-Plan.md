@@ -36,5 +36,17 @@ Liselle is a current first year student majoring in Computer Science at Californ
 
 
 # Business Strategy
+For the next 3-5 years, we want to focus on making our product more comfortable, making our product more affordable, and expanding the ability our product has to manage other health related tasks.
+
+###  ~(CASE STUDY)~
+
+### OKR 1 - 
+
+### OKR 2 - 
+
+### OKR 3 - 
+
 
 # Slogan
+Don't let the pressure get to you.
+
