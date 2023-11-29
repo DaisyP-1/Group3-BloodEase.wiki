@@ -14,6 +14,6 @@ To test that we are reaching the possibility of lowering our products' price by 
 
 ### OKR 1
 ### OKR 2
-We will have our test first with leather material to see how people like it and then switch over to different materials
+We will have our test first with leather material to see how people like it and then switch over to different materials to see if they like them as well.
 ### OKR 3 
 
