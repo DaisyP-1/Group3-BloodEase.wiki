@@ -38,7 +38,9 @@ For the next 3-5 years, we want to focus on making our product more comfortable,
 
 ###  ~(CASE STUDY)~
 
-### OKR 1 - 
+### OKR 1 - Improve our diabetes related technology
+The objective of our first OKR is to improve our diabetes related technology by making our product more simple to use. Our key results are to create 3-4 different user interfaces and to survey our customers to see which interface would be the easiest. Another key result would be to reflect our products with our customer reviews, by fixing complaints or adding suggestions that 30% or more that our customers would like. 
+
 
 ### OKR 2 - 
 
