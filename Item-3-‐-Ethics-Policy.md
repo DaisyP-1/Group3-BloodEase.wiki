@@ -12,7 +12,9 @@
 # Board
 
 
-> ## Sundar Pichai
+> > > 
+***
+## Sundar Pichai
 
 ![](https://assets.weforum.org/sf_account/image/responsive_small_webp_rA_TF_tkRNKjxk_gzlr9UlBXMhuoPZNeRaRO7-ys_xw.webp)
 
@@ -45,5 +47,3 @@ We believe that Mikhail Varshavski would be an amazing candidate for our board d
 The reason I want her on the board is because she how shown care about people personal data and wanting to improve people lifes by know who they area anbd what they need to prosuited a healthier life. WIth that in in mind her history will help improve the company by giving idea of how to work with peoples blood and also keeping taps on user health to see what they need to do for there improvement of there health futhering more our produtces to other who need it for there health.   
 
 
-
-***
