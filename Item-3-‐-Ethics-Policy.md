@@ -6,7 +6,6 @@
 5. Committed to making our health product financially accessible to all
 
 
-
 ***
 
 
@@ -16,6 +15,7 @@
 ## Anne Wojcicki
 
 ![](https://medschool.kp.org/content/dam/kp/som/homepage/about/board-of-directors/Board_Anne_Wojcicki_960x960.jpg)
+![test](https://github.com/favicon.ico)
 
 **Anne Wojcicki** is american entrepreneur and co founder and ceo of 23andme, a biotechnology and personal genomics company. Born on july 23m 1973 in sanmateo county california, she came rom a background in biology and healthcare in her years. She earned adegree in biology from yale university. In 2006 wojcicicji co founder 23and me with the goal in mind to provide individuals with acces to ther genetic information to better understand their ancestry health and there health long side.
 
