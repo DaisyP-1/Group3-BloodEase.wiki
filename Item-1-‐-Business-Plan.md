@@ -16,6 +16,12 @@ Some questions that guide us include: what tools will encourage people to stay o
 
 # External Opportunities
 
+We believe BloodEase has the potential to reach the masses through multiple collaborations. We would like to help kids start their health managing journey. BloodEase would be interested in collaborating with children appealing brands like Disney, Nickelodeon and DC to make special edition watch wristbands. To get publicity, we would like to set up booths in hospitals and demonstrate our product to hospital patients. We would also like to hold conferences where we can show our product to healthcare professionals who may recommend BloodEase to patients, friends, and potential investors. We also understand the power of social media and would like to give our product to fitness and health related social media influencers. We know that they can expose BloodEase to their followers.
+
+For funding opportunities, we are interested in the California Health Care Foundation’s Innovation Funds. According to their website, the CHCF “partner[s] with emerging companies to bring innovations and technology to California’s health care providers, payers, and patients so that all Californians have access to the care they need.” We are also interested in getting venture capital from the companies Kleiner Perkins and Andreessen Horowitz. According to builtin.com, both have invested money in companies in the healthcare industry and both invest in startups of all stages. Kleiner Perkins, in specific, likes to fund new startups.
+[Disney](https://www.disney.com/)
+
+
 # Teams
 
 # Business Strategy
