@@ -40,9 +40,6 @@ We believe that Mikhail Varshavski would be an amazing candidate for our board d
 
 ![](https://medschool.kp.org/content/dam/kp/som/homepage/about/board-of-directors/Board_Anne_Wojcicki_960x960.jpg)
 
-![](https://gracescience.org/wp-content/uploads/2016/02/Anne_Wojcicki_IMG_5679_A-e1457032859932-540x540.jpg)
-
-
 **Anne Wojcicki** is american entrepreneur and co founder and ceo of 23andme, a biotechnology and personal genomics company. Born on july 23m 1973 in sanmateo county california, she came rom a background in biology and healthcare in her years. She earned adegree in biology from yale university. In 2006 wojcicicji co founder 23and me with the goal in mind to provide individuals with acces to ther genetic information to better understand their ancestry health and there health long side.
 
 The reason I want her on the board is because she how shown care about people personal data and wanting to improve people lifes by know who they area anbd what they need to prosuited a healthier life. WIth that in in mind her history will help improve the company by giving idea of how to work with peoples blood and also keeping taps on user health to see what they need to do for there improvement of there health futhering more our produtces to other who need it for there health.   
