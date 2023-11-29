@@ -23,18 +23,17 @@ To get publicity, we would like to set up booths in hospitals and demonstrate ou
 For funding opportunities, we are interested in the [California Health Care Foundation’s Innovation Fund](https://www.chcf.org/program/chcf-innovation-fund/). According to their page, the CHCF “partner[s] with emerging companies to bring innovations and technology to California’s health care providers, payers, and patients so that all Californians have access to the care they need.” We are also interested in getting venture capital from the companies [Kleiner Perkins](https://www.kleinerperkins.com/#home) and [Andreessen Horowitz](https://a16z.com/). According to [BuiltIn](https://builtin.com/investments-exits/top-vc-firms), both have invested money in companies in the healthcare industry and both invest in tech startups of all stages. Genentech was one of the first companies Kleiner Perkins invested in. Andreessen Horowitz has a whole [page](https://a16z.com/bio-health/) dedicated to healthcare startups interested in funding.
 Kleiner Perkins, in specific, likes to fund new startups.
 
-
-
-
-
-
-
-
-
-
-
-
 # Teams
+
+##Charlie Lopez-Hernandez 
+Hernandez is a current student majoring in Computer Science at California State University East Bay. He is the director of marketing and commercial opportunities. His goal is to sell the products to customers and target audience to use the products. Hernandez previously worked in a warehouse and usually knows how the bussian go when it comes to selling products and understands how to ship products first thing out the warehouse. He can take the opportunity to sell products faster than a person needing a pencil to write. He will be helpful for the company to expand and sell the products with connections that he has and the way of marketing placement he sees in his work.  
+
+##Daisy Perez
+Perez is a current student majoring in Computer Science at California State University East Bay. She is the current director of manufacturing at BloodEase where she oversees the production quality of the company’s tech gear as well as its production line schedule. Perez previously worked at Starbucks where she developed the skills to communicate with people effectively, learned to work in a fast-paced environment, and learned how to manage a team. She takes a big interest in helping others achieve their health goals and hopes to fulfill this by working at a company that enables people to do so.
+
+## Liselle Santos
+Liselle is a current first year student majoring in Computer Science at California State University East Bay. She is the current customer service representative at BloodEase where she establishes an optimal customer service strategy to maintain positive relationships with customers and improve the company’s products and services. Liselle is determined to evaluate better opportunities that will benefit customers’ health goals. 
+
 
 # Business Strategy
 
