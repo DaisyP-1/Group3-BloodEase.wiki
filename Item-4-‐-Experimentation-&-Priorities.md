@@ -12,8 +12,9 @@ To test that we are reaching the possibility of lowering our products' price by 
 
 # Priorities
 
-### OKR 1
-### OKR 2
+ 
+Our priority is to make our product more comfortable. We think people will be more likely to buy and use our product if it fits well. We also think this OKR can be done much faster so we want to get it done first. 
 We will have our test first with leather material to see how people like it and then switch over to different materials to see if they like them as well.
-### OKR 3 
+  
+
 
