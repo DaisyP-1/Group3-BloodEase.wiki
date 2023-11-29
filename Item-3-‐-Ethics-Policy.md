@@ -12,6 +12,8 @@
 
 # Board
 
+*** 
+
 ## Anne Wojcicki
 
 ![](https://medschool.kp.org/content/dam/kp/som/homepage/about/board-of-directors/Board_Anne_Wojcicki_960x960.jpg)
@@ -22,6 +24,7 @@ The reason I want her on the board is because she how shown care about people pe
 [Reference](https://www.britannica.com/biography/Anne-Wojcicki)
 
 
+***
 
 ## Sundar Pichai
 
@@ -34,18 +37,15 @@ We believe that Pichai would be a great candidate for our board because he has l
 
 
 
+***
 
 ## Mikhail Varshavski
 
-***
+
 
 
 
 **Mikhail Varshavski** is well known as Dr. Mike. He is currently working as a physician after graduating from the Third Medical institute of Moscow. He uses his social media to provide health information to millennials from his YouTube channel with now over 11.4 million subscribers. He helps his audience by giving advice on how to improve people’s quality of life, and to extend their lives as well. 
 
 We believe that Mikhail Varshavski would be an amazing candidate for our board due to his passion for wanting to improve others' lives. His knowledge in health as well as his reputation and platform would help advertise our product. He shows he cares about his patients by hearing feedback from them, as well as addressing them in a good way.
-***
 
-***
-
-***
