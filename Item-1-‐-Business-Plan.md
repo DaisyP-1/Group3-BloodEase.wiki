@@ -1,5 +1,6 @@
 # Company Name
-BloodEase
+BloodEase.
+
 BloodEase is an app and smart watch company that helps people manage their blood pressure.
 Our app can remind people when to take their blood pressure readings, can make a log of their readings, and remind people when to take their medications. 
 
