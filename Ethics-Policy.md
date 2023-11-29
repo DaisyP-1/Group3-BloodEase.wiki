@@ -3,7 +3,7 @@
 2. Holding ourselves responsible for the health data of our users
 3. Being honest with how our users’ health data is used
 4. Ensuring that our app and products work properly to avoid health related harm
-5. Committed to making our health product accessible to all
+5. Committed to making our health product financially accessible to all
 
 
 # Board
