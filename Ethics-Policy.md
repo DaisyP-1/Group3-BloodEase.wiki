@@ -1,4 +1,9 @@
 # Core Items
+1. Focusing on helping society by empowering people to take the reins of their health
+2. Holding ourselves responsible for the health data of our users
+3. Being honest with how our users’ health data is used
+4. Ensuring that our app and products work properly to avoid health related harm
+5. Committed to making our health product accessible to all
 
 
 # Board
@@ -11,7 +16,7 @@ https://www.britannica.com/biography/Anne-Wojcicki
 
 Sundar Pichai
 
-Sundar Pichai is the current CEO of Google and has been since 2015. Before this, he was a Google manager that was involved in developing Google Chrome. Sundar received his Bachelors in Technology in Metallurgical Engineering from the Indian Institute of Technology Kharagpur=. In 1995, he got his masters in material sciences and semiconductor physics from Stanford University. In 2002, he graduated with an MBA from Wharton College. His first professional job was as an engineer and product manager at Applied Materials, a company that makes semiconductors. 
+Sundar Pichai is the current CEO of Google and has been since 2015. Before this, he was a Google manager that was involved in developing Google Chrome. Sundar received his Bachelors in Technology in Metallurgical Engineering from the Indian Institute of Technology Kharagpur. In 1995, he got his masters in material sciences and semiconductor physics from Stanford University. In 2002, he graduated with an MBA from Wharton College. His first professional job was as an engineer and product manager at Applied Materials, a company that makes semiconductors. 
 	We believe that Pichai would be a great candidate for our board because he has lots of technology and group managing experience. His tech background will help guide our team’s direction for BloodEase’s app and health gadgets. He can also pitch in with new ideas for our company. The LinkedIn article where we found his biography describes him as “an excellent leader and diplomat” who is “known for building strong teams, avoiding office politics, and respecting everyone’s opinion.” We believe he would work well in advising our company on how to build good work teams. His reputation of respecting everyone’s opinion will also establish a good atmosphere in our company’s work environment. 
 
 https://www.linkedin.com/pulse/career-story-sundar-pichai-google-gem-rajat-taneja
