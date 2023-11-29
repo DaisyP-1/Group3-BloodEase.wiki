@@ -40,8 +40,7 @@ We believe that Pichai would be a great candidate for our board because he has l
 
 ## Mikhail Varshavski
 
-
-
+![](https://kyruus-app-static.kyruus.com/providermatch/atlantic/photos/orig/varshavski-mikhail-1548680986.jpg)
 
 
 **Mikhail Varshavski** is well known as Dr. Mike. He is currently working as a physician after graduating from the Third Medical institute of Moscow. He uses his social media to provide health information to millennials from his YouTube channel with now over 11.4 million subscribers. He helps his audience by giving advice on how to improve people’s quality of life, and to extend their lives as well. 
