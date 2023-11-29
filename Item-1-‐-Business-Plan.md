@@ -42,7 +42,8 @@ For the next 3-5 years, we want to focus on making our product more comfortable,
 The objective of our first OKR is to improve our diabetes related technology by making our product more simple to use. Our key results are to create 3-4 different user interfaces and to survey our customers to see which interface would be the easiest. Another key result would be to reflect our products with our customer reviews, by fixing complaints or adding suggestions that 30% or more that our customers would like. 
 
 
-### OKR 2 - 
+### OKR 2 - Improving The Wearable
+The objective is to produce more wearable and confirmable products. In a few years, we want the product to change size and make it light on the matter of the product being wearable and flexible to the user wearing it. As of now, we have fiber on the product that sometimes can make the user more likely to wear our products. We want to improve on the wear on the products and be more easy and have more mobility. 
 
 ### OKR 3 - Improve Affordability
 The objective is to lower our products price by 5%. We think this is a realistic goal but hope to lower the price further in the future. The key results would be to lower the cost of production by at least 5%, to negotiate a good deal with our material wholesaler to lower production cost, and to increase the amount of products sold by 5%. 
