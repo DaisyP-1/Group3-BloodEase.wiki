@@ -38,15 +38,15 @@ For the next 3-5 years, we want to focus on making our product more comfortable,
 
 ###  ~(CASE STUDY)~
 
-### OKR 1 - Improve our diabetes related technology
-The objective of our first OKR is to improve our diabetes related technology by making our product more simple to use. Our key results are to create 3-4 different user interfaces and to survey our customers to see which interface would be the easiest. Another key result would be to reflect our products with our customer reviews, by fixing complaints or adding suggestions that 30% or more that our customers would like. 
+### OKR 1 - Improve our User Interface Technolgy  
+The objective of our first OKR is to improve our technology by making our product more simple to use. Our key results are to create 3-4 different user interfaces and to survey our customers to see which interface would be the easiest. Another key result would be to reflect our products with our customer reviews, by fixing complaints or adding suggestions that 30% or more of our customers would like. 
 
 
 ### OKR 2 - Improving The Wearable
 The objective is to produce more wearable and confirmable products. The key Result, we want the product to change size and make it lighter on the matter of the product being more wearable, and flexible. As of now, we have five different prototypes that have different designs and styles to make the users believe what fits them. 
 
 ### OKR 3 - Improve Affordability
-The objective is to lower our products price by 5%. We think this is a realistic goal but hope to lower the price further in the future. The key results would be to lower the cost of production by at least 5%, to negotiate a good deal with our material wholesaler to lower production cost, and to increase the amount of products sold by 5%. 
+The objective is to lower our product price by 5%. We think this is a realistic goal but hope to lower the price further in the future. The key results would be to lower the cost of production by at least 5%, to negotiate a good deal with our material wholesaler to lower production cost, and to increase the amount of products sold by 5%. 
 We think good company exposure can increase our sales.
 
 
