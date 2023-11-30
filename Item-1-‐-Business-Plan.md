@@ -30,6 +30,7 @@ Hernandez is a current student majoring in Computer Science at California State 
 
 ### Daisy Perez
 Perez is a current student majoring in Computer Science at California State University East Bay. She is the current director of manufacturing at BloodEase where she oversees the production quality of the company’s tech gear as well as its production line schedule. Perez previously worked at Starbucks where she developed the skills to communicate with people effectively and learned how to manage a team. She takes a big interest in helping others achieve their health goals and hopes to fulfill this by working at BloodEase.
+![Me](https://github.com/DaisyP-1/Group3-BloodEase/assets/57189317/cbeb9a9a-d3af-4b74-b2ec-9b6eb893b006)
 
 ### Liselle Santos
 Liselle is a current first year student majoring in Computer Science at California State University East Bay. She is the current customer service representative at BloodEase where she establishes an optimal customer service strategy to maintain positive relationships with customers and improve the company’s products and services. Liselle is determined to evaluate better opportunities that will benefit customers’ health goals. 
