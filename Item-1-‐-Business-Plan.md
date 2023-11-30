@@ -36,7 +36,7 @@ Liselle is a current first year student majoring in Computer Science at Californ
 # Business Strategy
 For the next 3-5 years, we want to focus on making our product more comfortable, making our product more affordable, and expanding the ability our product has to manage other health related tasks.
 
-###  (CASE STUDY)
+###  A Close Competitor
 A close competitor of BloodEase is SKG. Although SKG does not sell smart watches with the capability of taking blood pressure, SKG still focuses their company on making wearable health devices. From them, we learned how much time it takes to get a company off the ground. SKG won the prestigious German Red Dot Design Award 7 years after starting their company. We also learned that fashion and sleek designs can have a big impact on product sales.
 
 ### OKR 1 - Improve our User Interface Technolgy  
