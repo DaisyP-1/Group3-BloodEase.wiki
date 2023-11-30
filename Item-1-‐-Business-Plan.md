@@ -24,7 +24,9 @@ Kleiner Perkins, in specific, likes to fund new startups.
 # Teams
 
 ### Charlie Lopez-Hernandez 
-Hernandez is a current student majoring in Computer Science at California State University East Bay. He is the director of marketing and commercial opportunities. His goal is to sell the products to customers and target audience to use the products. Hernandez previously worked in a warehouse and usually knows how the business goes when it comes to selling products and understands how to ship products first thing out of the warehouse. He can take the opportunity to sell products faster than a person needing a pencil to write. He will be helpful for the company to expand and sell the products with the connections that he has. The way he sells products shows in his work.  
+Hernandez is a current student majoring in Computer Science at California State University East Bay. He is the director of marketing and commercial opportunities. His goal is to sell the products to customers and target audience to use the products. Hernandez previously worked in a warehouse and usually knows how the business goes when it comes to selling products and understands how to ship products first thing out of the warehouse. He can take the opportunity to sell products faster than a person needing a pencil to write. He will be helpful for the company to expand and sell the products with the connections that he has. The way he sells products shows in his work.
+![IMG_7173](https://github.com/DaisyP-1/Group3-BloodEase/assets/126935947/450f873d-0f73-4a33-91f4-5e959c59074b)
+  
 
 ### Daisy Perez
 Perez is a current student majoring in Computer Science at California State University East Bay. She is the current director of manufacturing at BloodEase where she oversees the production quality of the company’s tech gear as well as its production line schedule. Perez previously worked at Starbucks where she developed the skills to communicate with people effectively and learned how to manage a team. She takes a big interest in helping others achieve their health goals and hopes to fulfill this by working at BloodEase.
