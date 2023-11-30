@@ -34,7 +34,6 @@ Perez is a current student majoring in Computer Science at California State Univ
 
 ### Liselle Santos
 Liselle is a current first year student majoring in Computer Science at California State University East Bay. She is the current customer service representative at BloodEase where she establishes an optimal customer service strategy to maintain positive relationships with customers and improve the company’s products and services. Liselle is determined to evaluate better opportunities that will benefit customers’ health goals. 
-![Screenshot 2023-11-30 at 1 05 26 PM](https://github.com/DaisyP-1/Group3-BloodEase/assets/144382312/febfb834-ba54-4633-b17f-6e6f821449f5)
 
 
 
