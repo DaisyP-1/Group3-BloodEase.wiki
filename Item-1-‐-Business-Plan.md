@@ -37,7 +37,7 @@ Liselle is a current first year student majoring in Computer Science at Californ
 For the next 3-5 years, we want to focus on making our product more comfortable, making our product more affordable, and expanding the ability our product has to manage other health related tasks.
 
 ###  A Close Competitor
-A close competitor of BloodEase is SKG. Although SKG does not sell smart watches with the capability of taking blood pressure, SKG still focuses their company on making wearable health devices. From them, we learned how much time it takes to get a company off the ground. SKG won the prestigious German Red Dot Design Award 7 years after starting their company. We also learned that fashion and sleek designs can have a big impact on product sales.
+SKG is a close competitor of BloodEase. Although SKG does not sell smart watches with the capability of taking blood pressure, their specialty is to make wearable health technology. From them, we learned how much time it takes to get a company off the ground. SKG won the prestigious German Red Dot Design Award 7 years after starting their company. We also learned that fashion and sleek designs can have a big impact on product sales.
 
 ### OKR 1 - Improve our User Interface Technolgy  
 The objective of our first OKR is to improve our technology by making our product more simple to use. Our key results are to create 3-4 different user interfaces and to survey our customers to see which interface would be the easiest. Another key result would be to reflect our products with our customer reviews, by fixing complaints or adding suggestions that 30% or more of our customers would like. 
