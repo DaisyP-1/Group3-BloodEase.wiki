@@ -49,7 +49,7 @@ SKG is a close competitor of BloodEase. Although SKG does not sell smart watches
 The objective of our first OKR is to improve our technology by making our product more simple to use. Our key results are to create 3-4 different user interfaces and to survey our customers to see which interface would be the easiest. Another key result would be to reflect our products with our customer reviews, by fixing complaints or adding suggestions that 30% or more of our customers would like. 
 
 
-### OKR 2 - Improving The Wearable
+### OKR 2 - Improving The wearability
 The objective is to produce more wearable and confirmable products. The key Result, we want the product to change size and make it lighter on the matter of the product being more wearable, and flexible. As of now, we have five different prototypes that have different designs and styles to make the users believe what fits them. 
 
 ### OKR 3 - Improve Affordability
