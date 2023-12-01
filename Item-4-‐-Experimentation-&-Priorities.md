@@ -4,7 +4,7 @@
 To test our user interface technology, we would want our customers to reflect by taking a survey, which we would then take into account, what is working with our product. We would like to have our customers choose which interface is more simple and direct to use, as well as improve what is suggested to us by customers. 
 
 ### OKR 2
-What we have is 5 different materials to use strap leather, plastic, rubber, cloth, and metal. We want over 300 hundred people to wear our products and leave us a review of which material they think is more confirmable or what flaws there are in them. This will help us determine and see what the user wants from us. We want people to be comfortable with our product so we can get more revenue and produce more our our product. we will leave a comment box for any suggestions or comments.
+What we have is 5 different materials to use for the strap. They are leather, plastic, rubber, cloth, and metal. We want over 300 hundred people to wear our products and leave us a review of which material they think is more confirmable or what flaws there are in them. This will help us determine and see what the user wants from us. We want people to be comfortable with our product so we can get more revenue and produce more our our product. we will leave a comment box for any suggestions or comments.
   
 
 ### OKR 3 
